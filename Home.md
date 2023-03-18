@@ -2,6 +2,23 @@
 
 Deadline Lundi 20/03/2023 à 23:59.
 
+## Attendus
+
+- [ ] lien GitHub
+- [ ] lien vers vidéo présentant les fonctionnalités
+- [ ] lien vers déploiement de la dApp
+- [ ] code: correction faille, commentaire
+- [ ] code: dapp appelant les fonctions web3
+- [ ] code: dapp appelant les events
+- [ ] code: dapp affichage du compte utlisé et des proposals
+- [ ] dapp: déploiement sur un serveur vercel
+- [ ] dapp: affichage conditionnel en fonction du compte connecté
+- [ ] dapp: front travaillé
+- [ ] vidéo
+- [ ] README: installation
+- [ ] README: paragraphe sur la sécurisation/optimisation (parler de la version sans tally vote avec array, sans tally vote avec mapping, citer le cas où on supprimer certains statut)
+- [ ] README: 
+
 ## Features
 
 - [ ]  l’enregistrement d’une liste blanche d'électeurs.
@@ -19,12 +36,6 @@ Deadline Lundi 20/03/2023 à 23:59.
 - Votre code doit être optimal. ⇒ cours sur les bonnes pratiques
 - Votre dApp doit être sécurisée. ⇒ cours sur la sécurité
 - Vous devez utiliser la box react de Truffle.
-
-## Attendus
-
-- [ ]  lien GitHub
-- [ ]  lien vers vidéo présentant les fonctionnalités
-- [ ]  lien vers déploiement de la dApp
 
 ---
 
